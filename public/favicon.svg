@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>8Bits</title>
+  <!-- fundo com cantos "serrilhados" estilo pixel art -->
+  <path fill="#1b1035" d="M2 0h12v1h1v1h1v12h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1z"/>
+  <!-- sombra do 8 -->
+  <path fill="#7b3fe4" d="M5 4h6v1h-6z M4 5h8v1h-8z M4 6h2v2h-2z M10 6h2v2h-2z M4 8h8v2h-8z M4 10h2v2h-2z M10 10h2v2h-2z M4 12h8v1h-8z M5 13h6v1h-6z"/>
+  <!-- metade de cima do 8 -->
+  <path fill="#3ee6ff" d="M4 3h6v1h-6z M3 4h8v1h-8z M3 5h2v2h-2z M9 5h2v2h-2z M3 7h8v1h-8z"/>
+  <!-- metade de baixo do 8 -->
+  <path fill="#ff3ea5" d="M3 8h8v1h-8z M3 9h2v2h-2z M9 9h2v2h-2z M3 11h8v1h-8z M4 12h6v1h-6z"/>
+</svg>
