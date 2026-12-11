@@ -83,7 +83,7 @@ git clone <url-do-repositorio>
 2. Entre na pasta do projeto:
 
 ```bash
-cd 8bits
+cd 8Bits
 ```
 
 3. Instale as dependências:
@@ -101,9 +101,6 @@ Para iniciar o servidor local, execute:
 ```bash
 ng serve
 ```
-
-Depois, abra o navegador em `http://localhost:4200/`. A aplicação recarrega automaticamente sempre que você alterar qualquer arquivo do código-fonte.
-
 ---
 
 ## 🧰 Scripts úteis
@@ -125,12 +122,6 @@ O Angular CLI traz ferramentas poderosas para gerar código. Para criar um novo 
 ng generate component nome-do-componente
 ```
 
-Para ver a lista completa de schematics disponíveis (como `components`, `directives` ou `pipes`), execute:
-
-```bash
-ng generate --help
-```
-
 ---
 
 ## 🧪 Testes
@@ -142,8 +133,6 @@ Para executar os testes unitários com o [Vitest](https://vitest.dev/), use:
 ```bash
 ng test
 ```
-
----
 
 ---
 
