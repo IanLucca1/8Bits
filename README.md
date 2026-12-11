@@ -133,25 +133,6 @@ ng generate --help
 
 ---
 
-## 📁 Estrutura do projeto
-
-```text
-8bits/
-├── public/            # Arquivos estáticos (imagens, ícones, etc.)
-├── src/
-│   ├── app/           # Componentes, serviços, rotas e demais módulos
-│   ├── index.html     # Página principal
-│   ├── main.ts        # Ponto de entrada da aplicação
-│   └── styles.css     # Estilos globais
-├── angular.json       # Configurações do Angular CLI
-├── package.json       # Dependências e scripts
-└── tsconfig.json      # Configurações do TypeScript
-```
-
-> 💡 A estrutura segue o padrão do Angular CLI e pode variar conforme o projeto evolui.
-
----
-
 ## 🧪 Testes
 
 ### Testes unitários
@@ -181,37 +162,6 @@ Para compilar o projeto, execute:
 ```bash
 ng build
 ```
-
-Os arquivos gerados ficam na pasta `dist/`. Por padrão, o build de produção otimiza a aplicação para ter o melhor desempenho e velocidade.
-
----
-
-## 🤝 Como contribuir
-
-Contribuições são bem-vindas! Para colaborar:
-
-1. Faça um **fork** do projeto
-2. Crie uma branch para a sua alteração:
-   ```bash
-   git checkout -b feature/minha-feature
-   ```
-3. Faça o commit das suas mudanças:
-   ```bash
-   git commit -m "feat: adiciona minha feature"
-   ```
-4. Envie a branch para o repositório:
-   ```bash
-   git push origin feature/minha-feature
-   ```
-5. Abra um **Pull Request**
-
----
-
-## 📚 Recursos adicionais
-
-- [Visão geral e referência de comandos do Angular CLI](https://angular.dev/tools/cli)
-- [Documentação oficial do Angular](https://angular.dev/)
-- [Documentação do Vitest](https://vitest.dev/)
 
 ---
 
