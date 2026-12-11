@@ -37,10 +37,11 @@ Este projeto foi gerado com o [Angular CLI](https://github.com/angular/angular-c
 ## ✨ Funcionalidades
 
 - 🕹️ **Catálogo de jogos** com imagens, descrições e preços
-- 🔎 **Busca e filtros** por nome, categoria e plataforma
+- 🔎 **filtros** por categoria e preço
 - 📄 **Página de detalhes** de cada jogo
 - 🛒 **Carrinho de compras** para reunir os jogos escolhidos
 - 📱 **Layout responsivo**, para computador, tablet e celular
+- 📱 **Sistema de Contas**, deletar, alterar informações da conta, alterar senha
 
 > 💡 Esta lista pode ser ajustada conforme o que já está implementado no projeto.
 
