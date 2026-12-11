@@ -114,14 +114,6 @@ ng serve
 | `ng generate component nome` | Cria um novo componente |
 | `ng generate --help` | Lista todos os schematics disponíveis |
 
-### Gerando código (scaffolding)
-
-O Angular CLI traz ferramentas poderosas para gerar código. Para criar um novo componente, execute:
-
-```bash
-ng generate component nome-do-componente
-```
-
 ---
 
 ## 🧪 Testes
