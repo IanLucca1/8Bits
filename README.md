@@ -143,25 +143,7 @@ Para executar os testes unitários com o [Vitest](https://vitest.dev/), use:
 ng test
 ```
 
-### Testes end-to-end
-
-Para executar os testes de ponta a ponta (e2e), use:
-
-```bash
-ng e2e
-```
-
-> ⚠️ O Angular CLI não vem com um framework de testes e2e por padrão. Você pode escolher o que melhor se adapta às suas necessidades.
-
 ---
-
-## 🏗️ Build de produção
-
-Para compilar o projeto, execute:
-
-```bash
-ng build
-```
 
 ---
 
